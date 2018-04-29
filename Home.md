@@ -1,1 +1,7 @@
-Welcome to the etherdog wiki!
+以太狗用户维基
+
+# 使用协议
+
+# 使用手册
+## 保护数字资产
+[保护数字资产](protect)

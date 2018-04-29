@@ -6,7 +6,7 @@
    
 [管理数字代币](mngToken)   
     
-[关于导入地址](looseAccount)   
+[关于导入的地址](looseAccount)   
     
 [给数据签名](signData)    
 
